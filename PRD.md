@@ -52,7 +52,17 @@
 * As an Admin I want to be able to view payments and booking lists
 * As an Admin I want to be able to book for use
 
+# Non-Functional Requirments
+* Observability: Logging, Monitoring
+* The API should be secure and protect against common web attacks
+* Auditing
+* The API should have a response time of less than 500ms
+* Rest docs swagger/open-API
+* High availability: 99.0 %
+* Error handling
+* Database Migration
+* Testing
 
-
+# Diagrams
 
 
