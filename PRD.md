@@ -20,7 +20,6 @@
 * As a User I want to be able to pay my parking fee
 * As a User I want to be able to display my active parking booking
 * As a User I want to be able to display my upcoming parking booking
-* As a User I want to be able to display my parking history
 * As a User I want to be able to display my active parking timer
 * As a User I want to be able to display my parking history
 * As a User I want to be able to receive a notification if my booking is about to end
