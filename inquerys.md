@@ -21,3 +21,5 @@ coupon code from the parking provider (phase 2)
 available days and times for the slot is it changeable or fixed
 
 can admin add providers?
+
+how system owner will get payed
