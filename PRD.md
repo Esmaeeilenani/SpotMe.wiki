@@ -25,7 +25,7 @@
 * As a User I want to be able to display my parking history
 * As a User I want to be able to receive a notification if my booking is about to end
 * As a User I want to be able to view my ticket
-
+* As a User I want to be able to delete my  account
 
 ## Parking Provider Functionality
 * As a Parking Provider I want to be able to register (need revision)
