@@ -49,7 +49,7 @@
 * As an Admin I want to be able to manage users
 * As an Admin I want to be able to link with the parking camera
 * As an Admin I want to be able to view payments and booking lists
-* As an Admin I want to be able to book for use
+* As an Admin I want to be able to book for user
 
 # Non-Functional Requirments
 * Observability: Logging, Monitoring
