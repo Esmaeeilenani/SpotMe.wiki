@@ -27,7 +27,7 @@
 * As a User I want to be able to delete my  account
 
 ## Parking Provider Functionality
-* As a Parking Provider I want to be able to register (need revision)
+* As a Parking Provider I want to be able to register (as request to be approved by admins)
 * As a Parking Provider I want to be able to log in
 * As a Parking Provider I want to be able to reset my password
 * As a Parking Provider I want to be able to update my personal information
