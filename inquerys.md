@@ -1,25 +1,25 @@
-Guest booking
+Guest booking (confirmed)
 
-booking cancelation
+booking cancelation (confirmed)
 
-user invoice pdf
+user invoice pdf by email (confirmed)
 
-downloadable booking ticket
+downloadable booking ticket as PDF (confirmed)
 
-adding a ticket to the Apple wallet (phase 2)
+adding a ticket to the Apple wallet (confirmed)
 
-if the booking timer is finished and the user has not moved the car from the parking what is the penalty 
+if the booking timer is finished and the user has not moved the car from the parking what is the penalty (add extra money)
 
-QR Scanner system External or internal
+QR Scanner system External or internal (External confirmed)
 
-can the same provider have multiple buildings? if more add it to phase 2
+can the same provider have multiple buildings? (confirmed)
 
-getting client car ready with extra fees?
+getting the client's car ready with extra fees? (not confirmed)
 
-coupon code from the parking provider (phase 2)
+coupon code from the parking provider (confirmed)
 
-available days and times for the slot is it changeable or fixed
+available days and times for the slot is it changeable or fixed (changeable)
 
-can admin add providers?
+can admin add providers? (yes, not confirmed)
 
-how system owner will get payed
+how do the system owner will get payed: a percentage per parking slot, also as a parking provider
