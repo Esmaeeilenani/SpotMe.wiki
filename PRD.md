@@ -51,6 +51,9 @@
 * As an Admin I want to be able to view payments and booking lists
 * As an Admin I want to be able to book for user
 
+## API Integration
+* parking ticket scanner system
+
 # Non-Functional Requirments
 * Observability: Logging, Monitoring
 * The API should be secure and protect against common web attacks
