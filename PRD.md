@@ -4,23 +4,6 @@
 * **User:** The ability to search and book parking in the parking provider building
 
 # Functional Requirments
-## Guest Functionality
-* As a Guest I want to be able to explore parking providers
-* As a Guest I want to be able to search for specific parking providers
-* As a Guest I want to be able to explore parking for a specific provider
-* As a Guest I want to be able to choose parking based on available time and plan
-* As a Guest I want to be able to choose a parking slot
-* As a Guest I want to be able to pay my parking fee
-* As a Guest I want to be able to display my active parking booking
-* As a Guest I want to be able to display my upcoming parking booking
-* As a Guest I want to be able to display my active parking timer
-* As a Guest I want to be able to display my parking history
-* As a Guest I want to be able to receive a notification if my booking is about to end
-* As a Guest I want to be able to view my ticket
-* As a Guest I want to be able to view all my guest booking information after registration 
-***
-
-
 
 ## User Functionality
 * As a User I want to be able to register
@@ -103,3 +86,19 @@
 # Diagrams
 
 
+
+# ARC
+## Guest Functionality
+* As a Guest I want to be able to explore parking providers
+* As a Guest I want to be able to search for specific parking providers
+* As a Guest I want to be able to explore parking for a specific provider
+* As a Guest I want to be able to choose parking based on available time and plan
+* As a Guest I want to be able to choose a parking slot
+* As a Guest I want to be able to pay my parking fee
+* As a Guest I want to be able to display my active parking booking
+* As a Guest I want to be able to display my upcoming parking booking
+* As a Guest I want to be able to display my active parking timer
+* As a Guest I want to be able to display my parking history
+* As a Guest I want to be able to receive a notification if my booking is about to end
+* As a Guest I want to be able to view my ticket
+* As a Guest I want to be able to view all my guest booking information after registration 
