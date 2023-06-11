@@ -18,7 +18,7 @@ getting the client's car ready with extra fees? (not confirmed)
 
 coupon code from the parking provider (confirmed)
 
-available days and times for the slot is it changeable or fixed (changeable)
+available days and times for the slot is it changeable or fixed (changeable) (day by day or by update?)
 
 can admin add providers? (yes, not confirmed)
 
