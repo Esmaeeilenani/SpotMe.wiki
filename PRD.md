@@ -73,6 +73,7 @@
 * As an Admin I want to be able to link with the parking camera
 * As an Admin I want to be able to view payments and booking lists
 * As an Admin I want to be able to book for user
+* As an Admin I want to be able to perform car providers' functionality
 
 ## PTS (Parking Ticket Scanner) API Integration
 * As a PTS I want to be able to scan user tickets and return a response 
@@ -82,6 +83,7 @@
 * As a System I want to be able to send invoices to users by email (downloadable)
 * As a System I want to be able to add extra money as a penalty if the user booking is finished and the car is still in the slot
 * As a System I want to be able not to count coupon code use if the booking is canceled 
+* As a System I want to be able to cut a percentage of each parking payment for system owners 
 
 
 
