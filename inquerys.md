@@ -24,6 +24,6 @@ can admin add providers? (yes, not confirmed)
 
 how do the system owner will get payed: a percentage per parking slot, also as a parking provider
 
-is there a tester?
+is there a tester? (outsource)
 
-payment refund as a wallet point or in a credit card? 
+payment refund as a wallet point or in a credit card? payment refund as a wallet point or in a credit card? (as of now to credit card)
