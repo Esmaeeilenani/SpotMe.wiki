@@ -24,6 +24,6 @@ can admin add providers? (yes, not confirmed)
 
 how do the system owner will get payed: a percentage per parking slot, also as a parking provider
 
-is there a QA?
+is there a tester?
 
 payment refund as a wallet point or in a credit card? 
