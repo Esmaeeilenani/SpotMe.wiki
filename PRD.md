@@ -17,7 +17,9 @@
 * As a Guest I want to be able to display my parking history
 * As a Guest I want to be able to receive a notification if my booking is about to end
 * As a Guest I want to be able to view my ticket
-* As a Guest I want to be able to view all my guest booking information after registeration 
+* As a Guest I want to be able to view all my guest booking information after registration 
+***
+
 
 
 ## User Functionality
