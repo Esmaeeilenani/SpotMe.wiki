@@ -1,6 +1,6 @@
-Guest booking (confirmed)
+Guest booking (confirmed)  (how the data should be associated with the customer)
 
-booking cancelation (confirmed)
+booking cancelation (confirmed) (if the booking is starting in 15 Min cancelation is not allowed)
 
 user invoice pdf by email (confirmed)
 
@@ -18,10 +18,12 @@ getting the client's car ready with extra fees? (not confirmed)
 
 coupon code from the parking provider (confirmed)
 
-available days and times for the slot is it changeable or fixed (changeable) (day by day or by update?)
+available days and times for the slot are changeable or fixed (changeable) (day by day or by the update?)
 
 can admin add providers? (yes, not confirmed)
 
 how do the system owner will get payed: a percentage per parking slot, also as a parking provider
 
 is there a QA 
+
+payment refund as a wallet point or in a credit card? 
