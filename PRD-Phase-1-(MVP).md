@@ -39,10 +39,7 @@
 * As a Parking Provider I want to be able to reset my password
 * As a Parking Provider I want to be able to update my personal information
 * As a Parking Provider I want to be able to Logout
-* As a Parking Provider I want to be able to Logout
-* As a Parking Provider I want to be able to Logout
 * As a Parking Provider I want to be able to add a valet parking
-* As a Parking Provider I want to be able to add multiple valet parking
 * As a Parking Provider I want to be able to add a parking floor and slots to a valet parking
 * As a Parking Provider I want to be able to view booked slots in a valet parking
 * As a Parking Provider I want to be able to view available slots in a valet parking
