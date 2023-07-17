@@ -32,6 +32,27 @@
 * As a User I want to be able to view all my entry permit requests
 * As a User I want to be able to delete my  account
 
+
+## Parking Provider Functionality
+* As a Parking Provider I want to be able to register (as a request to be approved by admins)
+* As a Parking Provider I want to be able to log in
+* As a Parking Provider I want to be able to reset my password
+* As a Parking Provider I want to be able to update my personal information
+* As a Parking Provider I want to be able to Logout
+* As a Parking Provider I want to be able to Logout
+* As a Parking Provider I want to be able to Logout
+* As a Parking Provider I want to be able to add a valet parking
+* As a Parking Provider I want to be able to add multiple valet parking
+* As a Parking Provider I want to be able to add a parking floor and slots to a valet parking
+* As a Parking Provider I want to be able to view booked slots in a valet parking
+* As a Parking Provider I want to be able to view available slots in a valet parking
+* As a Parking Provider I want to be notified if the client wants his/her car to be delivered to his/her gate
+* As a Parking Provider I want to be able to view booking details
+* As a Parking Provider I want to be able to contact customer support
+* As a Parking Provider I want to be able to change the parking status for each slot
+* As a Parking Provider I want to be able to generate coupon code
+* As a Parking Provider I want to be able to set a timeframe and set use limit per user for my coupons code
+
 ## Admin Functionality
 * As an Admin I want to be able to log in
 * As an Admin I want to be able to reset my password
