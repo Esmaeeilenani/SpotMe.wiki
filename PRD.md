@@ -7,7 +7,7 @@
 
 ## User Functionality
 * As a User I want to be able to register
-* As a User I want to be able to login
+* As a User I want to be able to log in
 * As a User I want to be able to reset my password
 * As a User I want to be able to update my personal information
 * As a User I want to be able to Logout
